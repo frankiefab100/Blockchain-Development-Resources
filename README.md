@@ -290,6 +290,7 @@ _If you really appreciate the content of this repository, don't forget to give i
 | Platform                                      | Description                                                                |
 | --------------------------------------------- | -------------------------------------------------------------------------- |
 | [Moralis](https://moralis.io)                 | Moralis provides a single workflow for building high performance dapps     |
+| [Bitpont](https://www.bitpont.com/developers/free-access/) | Public API for querying DeFi lending and staking opportunities by network and asset without an API key |
 | [Thirdweb](https://thirdweb.com)              | Powerful SDK and intuitive tools for developers to implement web3 features |
 
 
